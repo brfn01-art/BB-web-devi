@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Randevu</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="dark-bg">
+    <header class="navbar">
+      <a href="index.html">← Ana Sayfa</a>
+    </header>
+
+    <section class="page">
+      <h2>Randevu Al</h2>
+      <form id="form">
+        <input type="text" placeholder="Ad Soyad" required />
+        <input type="date" required />
+        <input type="tel" placeholder="telefon no" required />
+        <input type="number" placeholder="kimlik no" required />
+        <input type="email" placeholder="E-posta" required />
+        <!-- Doktor seçimi -->
+        <select name="doctor" required>
+          <option value="" disabled selected>Doktor Seçiniz</option>
+          <option value="dr_ali">Dr. Yusuf Baydar</option>
+          <option value="dr_ayşe">Dr. Beritan Çellik</option>
+        </select>
+        <input type="datetime" placeholder="Tarih-Saat" required />
+        <button>Gönder</button>
+      </form>
+    </section>
+    <footer>© 2025 New Face Dental</footer>
+    <footer>©Berfin Barkiyer</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
